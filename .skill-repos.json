@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "使用 lark-cli 安全读取、总结、创建和编辑飞书云文档，写入前核对目标与内容。"
+}
